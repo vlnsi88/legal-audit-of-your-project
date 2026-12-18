@@ -1,61 +1,59 @@
-# 10. The Civil Law "Technological Assimilation" Model: Legal Fictions, Payment Bans & Quasi-Blockchains
+# 10. The Russian Digital Asset Framework: Technological Assimilation, 259-FZ & Fiscal Mining
 
-> **Core Postulate:** Attempting to regulate decentralized protocols solely by subsuming them into legacy civil code provisions creates a paradoxical legal fiction. By treating smart contracts merely as automated contract execution while simultaneously banning decentralized tokens as means of payment, restrictive civil law regimes stifle domestic liquidity, force retail users into gray-market P2P channels, and reduce enterprise DLT to centralized "quasi-blockchains."
+> **Core Postulate:** Russian digital asset legislation illustrates the limits of "technological assimilation." By forcing distributed ledger protocols into closed, centralized corporate platforms (Federal Law No. 259-FZ), taxing mining purely as industrial production (Federal Law No. 221-FZ), and banning decentralized tokens as payment instruments (Art. 140 Civil Code), the regime creates a dualistic legal fiction that forfeits the core trustless benefits of blockchain.
 
-*A comparative jurisprudence case study analyzing the Russian Civil Code (Arts. 140 & 309), central bank monetary restrictions, and global policy alternatives (El Salvador vs. UAE/Switzerland).*
-
----
-
-## 1. Technological Assimilation Under Civil Law (Art. 309(2) Civil Code)
-
-Unlike the European Union (which enacted a bespoke digital asset framework in **MiCA**) or the United States (which relies on case-law securities classification via **Howey**), the Russian civil law doctrine pursued a path of **technological assimilation**:
-
-* **Automated Execution of Legacy Obligations:** Under **Paragraph 2 of Article 309 of the Civil Code of the Russian Federation**, a smart contract is not recognized as an autonomous legal transaction or an independent governance primitive. Instead, it is qualified strictly as a **programmatic method of automated performance** of a traditional civil law obligation—where execution occurs automatically upon the occurrence of specified circumstances without a separate human expression of will.
-* **Doctrinal Limitations:** While this model allows an aggrieved party to petition a traditional civil court if code executes improperly, it falls significantly short of modern Web3 architecture. It **completely ignores decentralized DAO governance**, fails to account for pseudonymous multi-party protocols, and shifts all technological risk away from the code back onto traditional bilateral contract law.
+*Comprehensive statutory analysis of the Civil Code of the Russian Federation (Arts. 140 & 309), Federal Law No. 259-FZ (2020), Federal Law No. 221-ФЗ (2024), and Federal Law No. 127-FZ (Bankruptcy).*
 
 ---
 
-## 2. The Paradoxical Legal Fiction: Property vs. Payment Ban
+## 1. Dualistic Legal Regime: Property Protection vs. Circulation Ban
 
-This fragmented regulatory approach has produced an internal **legal fiction** within commercial and judicial practice:
+In the Russian Federation, private crypto-assets operate within a contradictory, dualistic legal environment:
 
-| Legal Dimension | Statutory / Judicial Treatment | Practical Market Consequence |
+| Legal Dimension | Statutory / Judicial Basis | Legal Effect & Market Reality |
 | :--- | :--- | :--- |
-| **Contract Execution** *(Art. 309(2) Civil Code)* | Recognizes automated programmatic execution of obligations. | Treats code as a mere technical tool subordinate to legacy civil contracts. |
-| **Asset & Insolvency Law** *(Judicial Practice)* | Courts recognize crypto-assets as **"other property" (*inoe imushchestvo*)** for bankruptcy estates and enforcement proceedings. | Crypto-assets can be seized, valued, and included in debtor insolvency pools. |
-| **Commercial Circulation** *(Art. 140 Civil Code & Central Bank Policy)* | Strictly prohibits decentralized tokens as a legal tender or means of payment for goods and services. | Strips crypto-assets of commercial payment utility, leaving capital trapped in a regulatory gray zone. |
-
-### The Gray-Market P2P Bottleneck
-When a jurisdiction recognizes that crypto-assets hold economic value yet prohibits licensed domestic exchanges from facilitating transparent fiat-to-crypto on/off-ramps, capital does not disappear—it migrates into **unregulated gray-market P2P transfers** (e.g., informal peer-to-peer escrow on offshore platforms like Bybit). Retail users are forced to send fiat to unverified third-party counterparties, maximizing fraud exposure while depriving the state of tax revenue, AML visibility, and institutional capital inflows.
+| **Contract Execution** | **Art. 309(2) Civil Code** | Subsumes smart contracts as a mere programmatic method of automated obligation performance, ignoring DAO governance and shifting all risk onto legacy contracts. |
+| **Insolvency & Enforcement** | **Bankruptcy Law (No. 127-FZ) & Case Law** | Recognizes digital currency as **"other property" (*inoe imushchestvo*)**, allowing courts and bailiffs to include crypto-assets in bankruptcy estates and enforcement seizures. |
+| **Commercial Payment** | **Art. 140 Civil Code & Central Bank Policy** | Strictly prohibits decentralized crypto-assets as legal tender or payment for goods/services—creating a legal fiction where an asset is protected as value yet excluded from commercial circulation. |
 
 ---
 
-## 3. Centralized "Quasi-Blockchains" vs. True Trustless Architecture
+## 2. Federal Law No. 221-FZ (2024): Purely Fiscal Regulation of Mining
 
-In jurisdictions where public, permissionless blockchains are restricted from commercial circulation, domestic financial institutions often deploy **permissioned, centralized DLT platforms** (for tokenized real-world assets or digital financial assets).
-
-* **Loss of Immanent Purpose:** Stripped of decentralization and censorship resistance, deploying a centralized ledger loses its core technological rationale—creating a **trustless environment**.
-* **Marketing Over Substance:** Such "quasi-blockchains" function merely as **marketing wrappers** that disguise legacy centralized banking infrastructure behind cross-cutting Web3 terminology, offering zero architectural resilience against unilateral administrative interference.
+The legalization of cryptocurrency mining under **Federal Law No. 221-FZ (2024)** demonstrates an **exclusively fiscal interest** by the state in cross-cutting technologies:
+* **Quasi-Industrial Framing:** Russian law regulates mining and validation not as integral components of decentralized IT infrastructure, but as **quasi-industrial production** of a digital product.
+* **The Circulation Vacuum:** While taxing mining output at the point of generation, the statute leaves the subsequent legal circulation, exchange, and liquidity of mined assets within the domestic jurisdiction largely unresolved.
 
 ---
 
-## 4. Policy Alternatives: Why Regulatory Sandboxes Beat Legal Tender Mandates
+## 3. Federal Law No. 259-FZ (2020): Centralized "Quasi-Blockchains"
 
-Resolving this stalemate requires separating **monetary sovereignty** from **capital market integration**:
+**Federal Law No. 259-FZ ("On Digital Financial Assets")** completely ignored the existence of public, permissionless blockchains such as Ethereum or Bitcoin:
+* **Capture by Closed Information Systems:** The legislator locked distributed ledger technology inside artificial, permissioned **"information systems"** operated by specific centralized entities (such as major commercial banks like Sber).
+* **Tokenized Legacy Debt:** Instead of regulating true cross-cutting Web3 protocols, 259-FZ converted Digital Financial Assets (DFAs) into mere **digitized traditional civil obligations** confined within a narrow perimeter of closed banking products.
+* **Phenomenon of DLT Imitation:** Critical analysis reveals a fundamental paradox: domestic DFA platforms preserve a **rigidly centralized and custodial architecture**. Stripped of decentralization and trustless execution, these "quasi-blockchains" lose their technological rationale and serve purely as marketing wrappers disguising legacy banking infrastructure.
 
-1. **Why El Salvador’s Legal Tender Model (2021) Is Flawed:** Declaring Bitcoin official legal tender alongside sovereign currency introduces severe macroeconomic volatility, high transaction resource costs, and exchange-rate instability—justifying central banks' reluctance to grant decentralized tokens sovereign payment status.
-2. **The Viable Path — Regulatory Sandboxes & Licensed Gateways (UAE / Switzerland Model):** Rather than forcing Bitcoin into everyday retail payments or banning it into the shadows, states should establish **regulatory sandboxes** and **state-supervised exchange infrastructure**. Bringing crypto-to-fiat conversion under transparent licensing allows capital to enter the domestic economy legally, enables institutional investment and taxation, and eliminates dangerous gray-market P2P workarounds.
+---
+
+## 4. Policy Alternatives: Sandboxes Over Gray-Market P2P
+
+When a state bans regulated domestic exchanges while recognizing crypto's economic value, capital migrates into **gray-market P2P schemes** (e.g., informal peer-to-peer transfers via offshore platforms like Bybit), exposing citizens to unverified counterparties and depriving the budget of tax revenue.
+
+* **Why El Salvador (2021) Is Not the Answer:** Granting Bitcoin legal tender status introduces severe exchange-rate volatility and high resource costs, destabilizing national monetary policy.
+* **The Optimal Path (UAE / Switzerland Model):** Establishing **regulatory sandboxes** and state-supervised, transparent fiat-to-crypto exchanges allows capital to enter the domestic economy legally, ensuring tax compliance, AML oversight, and investor protection without monetary destabilization.
 
 ---
 
 ## 🛡️ Actionable Takeaways Before Mainnet Deployment
 
-* **For Developers:** Do not assume that deploying on a permissioned, centralized DLT network satisfies Web3 security or decentralization standards. Understand whether your architecture provides genuine cryptographic trustlessness or merely replicates a centralized database.
-* **For Founders:** If operating in restrictive civil law jurisdictions, recognize the sharp legal divide between **holding crypto as property** and **accepting crypto as payment**. Never integrate direct token payment rails where statutory currency monopolies (e.g., Art. 140 Civil Code) prohibit non-fiat settlement.
-* **For Investors:** Evaluate jurisdictional friction carefully. Protocols relying on gray-market P2P fiat bridges face acute banking de-risking, freeze orders, and counterparty default risks compared to projects domiciled in sandbox-friendly hubs (such as the **UAE** or **Switzerland**).
+* **For Developers:** Distinguish between **permissionless public blockchains** and **centralized enterprise DLT**. Deploying on closed banking "information systems" under 259-FZ entails custodial, centralized architecture rather than trustless Web3 execution.
+* **For Founders:** In restrictive civil law jurisdictions, never conflate **property recognition** (for tax/bankruptcy) with **payment legality**. Ensure fiat off-ramps rely on licensed, transparent gateways rather than informal P2P drop networks.
+* **For Investors:** Factor regulatory fragmentation into jurisdictional due diligence—recognizing the operational gap between mining/asset holding and lawful domestic liquidity conversion.
 
 ---
 
-## 📚 Primary Statutory & Doctrinal References
-* **Civil Code of the Russian Federation (Part One)**, Federal Law No. 51-FZ of Nov. 30, 1994 (as amended Aug. 8, 2024), **Article 140** (Legal Tender) & **Article 309(2)** (Automated Performance of Obligations), Sobranie Zakonodatel'stva RF [SZ RF] 1994, No. 32, Item 3301.
-* Comparative Regulatory Models: **El Salvador Bitcoin Law** (Decree No. 57, 2021) vs. **UAE (VARA / ADGM)** and **Switzerland (DLT Act)** Regulatory Sandbox Frameworks.
+## 📚 Primary Statutory References
+* **Civil Code of the Russian Federation (Part One)**, Federal Law No. 51-FZ of Nov. 30, 1994 (as amended Aug. 8, 2024), **Arts. 140 & 309(2)**, SZ RF 1994, No. 32, Item 3301.
+* **Federal Law No. 259-FZ of July 31, 2020**, *"On Digital Financial Assets, Digital Currency and on Amendments to Certain Legislative Acts of the Russian Federation,"* **Art. 19**, SZ RF 2020, No. 31 (Part I), Item 5018.
+* **Federal Law No. 221-FZ (2024)** *(Regulation of Digital Currency Mining Activities)*.
+* **Federal Law No. 127-FZ of Oct. 26, 2002**, *"On Insolvency (Bankruptcy)."*
